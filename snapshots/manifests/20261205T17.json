@@ -1,0 +1,42 @@
+{
+  "run_id": "20261205T17",
+  "fetched_at": "2026-12-05T17:00:44+00:00",
+  "window_start": "2026-12-02T17",
+  "success": true,
+  "error": null,
+  "duration_s": 9.31,
+  "rows": {
+    "region-data": 2140,
+    "fuel-type-data": 4604,
+    "interchange-data": 1304
+  },
+  "requests": [
+    {
+      "route": "region-data",
+      "page": 0,
+      "status": 200,
+      "elapsed_s": 3.661,
+      "headers": {},
+      "rows": 2140,
+      "total": 2140
+    },
+    {
+      "route": "fuel-type-data",
+      "page": 0,
+      "status": 200,
+      "elapsed_s": 3.633,
+      "headers": {},
+      "rows": 4604,
+      "total": 4604
+    },
+    {
+      "route": "interchange-data",
+      "page": 0,
+      "status": 200,
+      "elapsed_s": 1.922,
+      "headers": {},
+      "rows": 1304,
+      "total": 1304
+    }
+  ]
+}
